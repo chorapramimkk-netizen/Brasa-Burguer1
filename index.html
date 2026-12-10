@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5b829">
+  <meta name="description" content="Hambúrguer de verdade, feito na hora. Escolha seu favorito na Brasa Burger.">
+  <title>Brasa Burger | Seu próximo favorito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="topline">Pediu, chegou quentinho. <span>Entrega grátis acima de R$ 60</span></div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Brasa Burger, início"><span class="brand-mark">B</span><span>BRASA<span class="brand-light">BURGER</span></span></a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#cardapio">Cardápio</a><a href="#combos">Combos</a><a href="#sobre">Nossa brasa</a>
+    </nav>
+    <button class="cart-button" id="open-cart" aria-label="Abrir sacola">Sacola <span id="cart-count">0</span></button>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="hero-note"><span class="flame">✦</span> A FOME ESCOLHE. A BRASA FAZ.</p>
+        <h1>Hoje merece<br><em>um baita</em> burger.</h1>
+        <p class="hero-description">Pão tostado, carne suculenta e aquele queijo derretendo sem pressa.</p>
+        <a class="button button-dark" href="#cardapio">Escolher meu burger <span aria-hidden="true">↘</span></a>
+        <div class="hero-foot"><span class="rating">★★★★★</span> 4,8 <span class="muted">· mais de 2 mil pedidos felizes</span></div>
+      </div>
+      <div class="hero-art" aria-label="Hambúrguer artesanal com queijo, alface e tomate">
+        <div class="hero-stamp">FEITO<br>NA BRASA</div>
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=85" alt="Hambúrguer alto com queijo, alface e tomate" fetchpriority="high">
+        <span class="art-caption">O clássico da casa<br><b>desde a primeira mordida.</b></span>
+      </div>
+      <div class="hero-side">BRASA ACESA • BURGER FELIZ • BRASA ACESA • BURGER FELIZ</div>
+    </section>
+
+    <section class="menu-section" id="cardapio">
+      <div class="section-head"><div><p class="section-kicker">ESCOLHA SEU LADO</p><h2>Cardápio <span>da casa</span></h2></div><p>Ingredientes de verdade,<br>sem atalhos no sabor.</p></div>
+      <div class="filters" role="group" aria-label="Filtrar cardápio">
+        <button class="filter is-active" data-filter="todos">Tudo <span>10</span></button>
+        <button class="filter" data-filter="classicos">Clássicos</button>
+        <button class="filter" data-filter="especiais">Da brasa</button>
+        <button class="filter" data-filter="acompanhamentos">Acompanhamentos</button>
+      </div>
+      <div class="product-grid" id="product-grid">
+        <article class="product-card" data-category="classicos">
+          <a class="product-image" href="cheese-da-casa.html" aria-label="Ver Cheese da Casa"><img src="https://images.unsplash.com/photo-1553979459-d2229ba7433a?auto=format&fit=crop&w=720&q=82" alt="Foto de Cheese da Casa" loading="lazy"><span class="tag">O QUERIDINHO</span></a>
+          <div class="product-info"><div><h3><a class="product-link" href="cheese-da-casa.html">Cheese da Casa</a></h3><p>Carne 160g, cheddar, picles e molho da casa.</p></div><div class="product-bottom"><strong>R$ 32,90</strong><button class="add-button" data-name="Cheese da Casa" data-price="32.90" aria-label="Adicionar Cheese da Casa">+</button></div></div>
+        </article>
+        <article class="product-card" data-category="especiais">
+          <a class="product-image" href="brasa-bacon.html" aria-label="Ver Brasa Bacon"><img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=720&q=82" alt="Foto de Brasa Bacon" loading="lazy"><span class="tag tag-red">MAIS BRASA</span></a>
+          <div class="product-info"><div><h3><a class="product-link" href="brasa-bacon.html">Brasa Bacon</a></h3><p>Carne 180g, bacon crocante, queijo prato e barbecue.</p></div><div class="product-bottom"><strong>R$ 38,90</strong><button class="add-button" data-name="Brasa Bacon" data-price="38.90" aria-label="Adicionar Brasa Bacon">+</button></div></div>
+        </article>
+        <article class="product-card" data-category="classicos">
+          <a class="product-image" href="duplo-melt.html" aria-label="Ver Duplo Melt"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=720&q=82" alt="Foto de Duplo Melt" loading="lazy"><span class="tag">DUPLO</span></a>
+          <div class="product-info"><div><h3><a class="product-link" href="duplo-melt.html">Duplo Melt</a></h3><p>Duas carnes smash, cheddar duplo e cebola na chapa.</p></div><div class="product-bottom"><strong>R$ 42,90</strong><button class="add-button" data-name="Duplo Melt" data-price="42.90" aria-label="Adicionar Duplo Melt">+</button></div></div>
+        </article>
+        <article class="product-card" data-category="especiais">
+          <a class="product-image" href="verde-de-respeito.html" aria-label="Ver Verde de Respeito"><img src="https://images.unsplash.com/photo-1520072959219-c595dc870360?auto=format&fit=crop&w=720&q=82" alt="Foto de Verde de Respeito" loading="lazy"><span class="tag tag-green">SEM CARNE</span></a>
+          <div class="product-info"><div><h3><a class="product-link" href="verde-de-respeito.html">Verde de Respeito</a></h3><p>Burger vegetal, queijo, alface, tomate e maionese verde.</p></div><div class="product-bottom"><strong>R$ 34,90</strong><button class="add-button" data-name="Verde de Respeito" data-price="34.90" aria-label="Adicionar Verde de Respeito">+</button></div></div>
+        </article>
+        <article class="product-card" data-category="especiais">
+          <a class="product-image" href="bbq-cebola.html" aria-label="Ver BBQ Cebola"><img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=720&q=82" alt="Foto de BBQ Cebola" loading="lazy"><span class="tag">DEFUMADO</span></a>
+          <div class="product-info"><div><h3><a class="product-link" href="bbq-cebola.html">BBQ Cebola</a></h3><p>Carne 180g, cebola crispy, cheddar e molho barbecue.</p></div><div class="product-bottom"><strong>R$ 39,90</strong><button class="add-button" data-name="BBQ Cebola" data-price="39.90" aria-label="Adicionar BBQ Cebola">+</button></div></div>
+        </article>
+        <article class="product-card" data-category="especiais">
+          <a class="product-image" href="frango-crocante.html" aria-label="Ver Frango Crocante"><img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=720&q=82" alt="Foto de Frango Crocante" loading="lazy"><span class="tag">CROCANTE</span></a>
+          <div class="product-info"><div><h3><a class="product-link" href="frango-crocante.html">Frango Crocante</a></h3><p>Frango empanado, queijo, alface e maionese de limão.</p></div><div class="product-bottom"><strong>R$ 36,90</strong><button class="add-button" data-name="Frango Crocante" data-price="36.90" aria-label="Adicionar Frango Crocante">+</button></div></div>
+        </article>
+        <article class="product-card" data-category="especiais">
+          <a class="product-image" href="jalapeno-picante.html" aria-label="Ver Jalapeño Picante"><img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=720&q=82" alt="Foto de Jalapeño Picante" loading="lazy"><span class="tag tag-red">PICANTE</span></a>
+          <div class="product-info"><div><h3><a class="product-link" href="jalapeno-picante.html">Jalapeño Picante</a></h3><p>Carne 160g, pepper jack, jalapeño e maionese picante.</p></div><div class="product-bottom"><strong>R$ 40,90</strong><button class="add-button" data-name="Jalapeño Picante" data-price="40.90" aria-label="Adicionar Jalapeño Picante">+</button></div></div>
+        </article>
+        <article class="product-card" data-category="especiais">
+          <a class="product-image" href="cogumelo-swiss.html" aria-label="Ver Cogumelo & Swiss"><img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=720&q=82" alt="Foto de Cogumelo & Swiss" loading="lazy"><span class="tag">DA CASA</span></a>
+          <div class="product-info"><div><h3><a class="product-link" href="cogumelo-swiss.html">Cogumelo & Swiss</a></h3><p>Carne 180g, cogumelos salteados e queijo suíço.</p></div><div class="product-bottom"><strong>R$ 43,90</strong><button class="add-button" data-name="Cogumelo & Swiss" data-price="43.90" aria-label="Adicionar Cogumelo & Swiss">+</button></div></div>
+        </article>
+        <article class="product-card" data-category="acompanhamentos">
+          <a class="product-image" href="batata-da-brasa.html" aria-label="Ver Batata da Brasa"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=720&q=82" alt="Foto de Batata da Brasa" loading="lazy"><span class="tag">CROC CROC</span></a>
+          <div class="product-info"><div><h3><a class="product-link" href="batata-da-brasa.html">Batata da Brasa</a></h3><p>Porção dourada com páprica e maionese da casa.</p></div><div class="product-bottom"><strong>R$ 18,90</strong><button class="add-button" data-name="Batata da Brasa" data-price="18.90" aria-label="Adicionar Batata da Brasa">+</button></div></div>
+        </article>
+        <article class="product-card" data-category="acompanhamentos">
+          <a class="product-image" href="aneis-de-cebola.html" aria-label="Ver Anéis de cebola"><img src="https://images.unsplash.com/photo-1639024471283-03518883512d?auto=format&fit=crop&w=720&q=82" alt="Foto de Anéis de cebola" loading="lazy"><span class="tag tag-red">PRA DIVIDIR</span></a>
+          <div class="product-info"><div><h3><a class="product-link" href="aneis-de-cebola.html">Anéis de cebola</a></h3><p>Empanados na hora, com molho barbecue defumado.</p></div><div class="product-bottom"><strong>R$ 21,90</strong><button class="add-button" data-name="Anéis de cebola" data-price="21.90" aria-label="Adicionar Anéis de cebola">+</button></div></div>
+        </article>
+      </div>
+    </section>
+    <section class="combo-band" id="combos"><div class="combo-copy"><p class="section-kicker">FOME DE COMBO?</p><h2>Seu burger.<br>Sua batata.<br><em>Seu momento.</em></h2><p>Junte o Cheese da Casa com batata e bebida por <b>R$ 49,90.</b></p><button class="button button-yellow" id="add-combo">Quero meu combo <span>↗</span></button></div><div class="combo-image"><img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=1000&q=85" alt="Combo de hambúrguer, batata e bebida" loading="lazy"><span class="combo-price">R$ 49<small>,90</small></span></div></section>
+    <section class="promise" id="sobre"><span class="promise-icon">✳</span><p>Carne na chapa quente.<br><b>Sem conversa fiada.</b></p><span class="promise-detail">A gente acredita que um bom burger começa no ingrediente e termina naquela pausa depois da primeira mordida.</span></section>
+  </main>
+  <footer><a class="brand" href="#inicio"><span class="brand-mark">B</span><span>BRASA<span class="brand-light">BURGER</span></span></a><span>Feito com fome e carinho.</span><span>© 2026 Brasa Burger</span></footer>
+  <dialog id="cart-dialog" aria-labelledby="cart-title"><div class="cart-head"><h2 id="cart-title">Sua sacola</h2><button id="close-cart" class="close-button" aria-label="Fechar sacola">×</button></div><div id="cart-items" class="cart-items"><p class="empty-cart">Sua sacola está vazia. Tem burger esperando por você.</p></div><div class="cart-total"><span>Total</span><strong id="cart-total">R$ 0,00</strong></div><button id="checkout" class="button button-dark checkout-button" disabled>Continuar pedido <span>↗</span></button></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
+
